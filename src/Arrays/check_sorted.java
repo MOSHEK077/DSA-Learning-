@@ -22,3 +22,4 @@ public class check_sorted {
     }
 
 }
+//Time complexity = O(n).
